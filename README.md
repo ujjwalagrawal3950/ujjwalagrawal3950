@@ -1,33 +1,108 @@
-# Ujjwal Agrawal
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Ujjwal Agrawal — Full-Stack & AI Engineer" src="./assets/hero-dark.svg" width="100%">
+  </picture>
+</p>
 
-Full-Stack & AI Engineer · EE Undergrad @ NIT Jalandhar '27 · Open to SDE & AI roles
+<p align="left">
+  <a href="https://ujjwalagrawal.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg">
+      <img alt="Portfolio" src="./assets/btn-portfolio-dark.svg" height="34">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ujjwal-agrawal-b1ba312b3">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg">
+      <img alt="LinkedIn" src="./assets/btn-linkedin-dark.svg" height="34">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://white-board-lac.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-demo-light.svg">
+      <img alt="WhiteBoard Live Demo" src="./assets/btn-demo-dark.svg" height="34">
+    </picture>
+  </a>
+</p>
 
-[Portfolio](https://ujjwalagrawal.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ujjwal-agrawal-b1ba312b3) · [Repositories](https://github.com/ujjwalagrawal3950?tab=repositories)
-
----
-
-### About
-
-I build reliable full-stack applications and production-minded AI systems — from real-time collaborative web apps to guarded agentic RAG and voice workflows. Currently completing my B.Tech in Electrical Engineering at **NIT Jalandhar** (2027).
+<br>
 
 ### Selected Work
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[Guarded-Agentic-Rag](https://github.com/ujjwalagrawal3950/Guarded-Agentic-Rag)** | Observable agentic RAG with input guardrails, semantic reranking, and RAGAS evaluation | FastAPI, LangGraph, NeMo Guardrails, Qdrant, FlashRank, Portkey |
-| **[Email_classifier](https://github.com/ujjwalagrawal3950/Email_classifier)** | Parallel LLM email intelligence for classification, intent detection, entity extraction, and routing | Python, LangChain, LangGraph, Groq, Pydantic, Streamlit |
-| **[Voice-Assistance-](https://github.com/ujjwalagrawal3950/Voice-Assistance-)** | **Virtual KAM** — real-time AI voice assistant analyzing sales, inventory, and pricing for e-commerce sellers | Python, TypeScript, Pipecat, Gemini API, Whisper, Piper TTS |
-| **[WhiteBoard](https://github.com/ujjwalagrawal3950/WhiteBoard)** · [Live](https://white-board-lac.vercel.app) | Real-time collaborative infinite canvas with multi-user cursors, shapes, sticky notes, and layers | React, Redux Toolkit, Node.js, Express, Socket.IO, MongoDB |
-| **[Chat-Application](https://github.com/ujjwalagrawal3950/Chat-Application)** | **QRConnect** — privacy-first chat and file sharing via reusable QR endpoints without phone numbers | TypeScript, React, Vite |
-| **[Rating-remover](https://github.com/ujjwalagrawal3950/Rating-remover)** | Lightweight Chrome extension that hides LeetCode difficulty tags for distraction-free practice | JavaScript, CSS, Chrome Extensions API |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <strong><a href="https://github.com/ujjwalagrawal3950/Guarded-Agentic-Rag">Guarded Agentic RAG</a></strong> &nbsp;<code>AI · Production</code><br>
+        <sub>Observable RAG pipeline with input guardrails, semantic reranking, and automated RAGAS evaluation.</sub><br>
+        <sub><code>FastAPI</code> <code>LangGraph</code> <code>NeMo</code> <code>Qdrant</code> <code>Portkey</code></sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <strong><a href="https://github.com/ujjwalagrawal3950/Voice-Assistance-">Virtual KAM</a></strong> &nbsp;<code>AI · Voice</code><br>
+        <sub>Real-time voice assistant analyzing sales, inventory, and pricing for e-commerce sellers.</sub><br>
+        <sub><code>Pipecat</code> <code>Gemini API</code> <code>Whisper</code> <code>Piper TTS</code></sub>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <strong><a href="https://github.com/ujjwalagrawal3950/Email_classifier">Email Intelligence</a></strong> &nbsp;<code>AI · Workflow</code><br>
+        <sub>Parallel LLM chains for classification, intent detection, entity extraction, and stateful routing.</sub><br>
+        <sub><code>LangChain</code> <code>LangGraph</code> <code>Groq</code> <code>Pydantic</code></sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <strong><a href="https://github.com/ujjwalagrawal3950/WhiteBoard">WhiteBoard</a></strong> &nbsp;<code>Full-Stack</code> &nbsp;·&nbsp; <a href="https://white-board-lac.vercel.app"><strong>Live ↗</strong></a><br>
+        <sub>Collaborative infinite canvas with live cursors, shapes, sticky notes, layers, and dark mode.</sub><br>
+        <sub><code>React 19</code> <code>Redux</code> <code>Node.js</code> <code>Socket.IO</code> <code>MongoDB</code></sub>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <strong><a href="https://github.com/ujjwalagrawal3950/Chat-Application">QRConnect</a></strong> &nbsp;<code>TypeScript · Privacy</code><br>
+        <sub>Chat and file sharing via reusable QR endpoints — supports expiring threads without phone numbers.</sub><br>
+        <sub><code>TypeScript</code> <code>React</code> <code>Vite</code></sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <strong><a href="https://github.com/ujjwalagrawal3950/Rating-remover">LeetCode Focus Mode</a></strong> &nbsp;<code>Extension</code><br>
+        <sub>CSS-first Chrome extension that obscures difficulty tags and ratings for distraction-free practice.</sub><br>
+        <sub><code>JavaScript</code> <code>CSS</code> <code>Chrome Storage API</code></sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
-### Stack
+<br>
 
-- **Languages:** Python, TypeScript, JavaScript, C++
-- **AI & Agents:** LangGraph, LangChain, NeMo Guardrails, Qdrant, FlashRank, Portkey, RAGAS, Gemini API, Groq, Pipecat
-- **Frontend:** React, Next.js, Redux Toolkit, Vite, HTML/CSS, Canvas API
-- **Backend & Infra:** Node.js, Express, FastAPI, Socket.IO, MongoDB, Docker, Streamlit
+### Technical Stack
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Technical Stack — Languages, AI & Agents, Frontend, Backend & Infra" src="./assets/stack-dark.svg" width="100%">
+  </picture>
+</p>
+
+<br>
 
 ---
 
-*Make it work, then make it beautiful.*
+<p align="center">
+  <sub><em>Make it work, then make it beautiful.</em> &nbsp;·&nbsp; B.Tech EE, NIT Jalandhar '27 &nbsp;·&nbsp; <a href="https://github.com/ujjwalagrawal3950?tab=repositories">All repositories ↗</a></sub>
+</p>
